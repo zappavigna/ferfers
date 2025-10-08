@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Tokyo Dreams';
+    src: local('Tokyo Dreams Regular'), local('Tokyo-Dreams-Regular'),
+        url('TokyoDreams-Regular.woff2') format('woff2'),
+        url('TokyoDreams-Regular.woff') format('woff'),
+        url('TokyoDreams-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
