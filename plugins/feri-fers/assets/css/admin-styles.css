@@ -1,0 +1,696 @@
+/*
+ * Feri Fers - Luxury Jewelry Plugin Styles
+ * Design moderno e lussuoso per gioielleria
+ */
+
+/* Importa font eleganti */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap');
+
+:root {
+    /* Colori Luxury */
+    --feri-primary: #AD1736;
+    --feri-primary-dark: #8a122b;
+    --feri-primary-light: #d63859;
+    --feri-primary-glow: rgba(173, 23, 54, 0.3);
+    
+    --feri-gold: #D4AF37;
+    --feri-gold-light: #F4E5B2;
+    --feri-gold-dark: #B8941F;
+    
+    --feri-pearl: #FFF8F0;
+    --feri-silver: #C0C0C0;
+    --feri-platinum: #E5E4E2;
+    
+    --feri-dark: #1a1a1a;
+    --feri-gray: #6c757d;
+    --feri-light-gray: #f8f9fa;
+    --feri-white: #ffffff;
+    
+    /* Font eleganti per gioielleria */
+    --feri-font-luxury: 'Playfair Display', serif;
+    --feri-font-modern: 'Montserrat', sans-serif;
+    --feri-font-elegant: 'Libre Baskerville', serif;
+    
+    /* Ombre lussuose */
+    --feri-shadow-sm: 0 2px 15px rgba(0,0,0,0.08);
+    --feri-shadow-md: 0 5px 25px rgba(0,0,0,0.12);
+    --feri-shadow-lg: 0 10px 40px rgba(0,0,0,0.15);
+    --feri-shadow-xl: 0 20px 60px rgba(0,0,0,0.2);
+    --feri-shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.3);
+    
+    /* Bordi raffinati */
+    --feri-radius-sm: 12px;
+    --feri-radius-md: 20px;
+    --feri-radius-lg: 30px;
+    
+    /* Transizioni fluide */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Reset e Base */
+* {
+    transition: var(--transition-smooth);
+}
+
+body {
+    background: linear-gradient(135deg, var(--feri-pearl) 0%, var(--feri-white) 100%);
+    font-family: var(--feri-font-modern);
+    color: var(--feri-dark);
+    line-height: 1.6;
+}
+
+/* Background pattern elegante */
+.wrap {
+    position: relative;
+    background-image: 
+        radial-gradient(circle at 20% 80%, var(--feri-gold-light) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, var(--feri-primary-glow) 0%, transparent 50%);
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Titoli Lussuosi */
+.wrap h2 {
+    font-family: var(--feri-font-luxury);
+    font-weight: 700;
+    font-size: 42px;
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-gold) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.wrap h2 i {
+    margin-right: 20px;
+    font-size: 48px;
+    background: linear-gradient(135deg, var(--feri-gold) 0%, var(--feri-primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.1) rotate(5deg); }
+}
+
+/* Card Glassmorphism */
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--feri-radius-md);
+    box-shadow: var(--feri-shadow-lg);
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--feri-gold) 0%, var(--feri-primary) 50%, var(--feri-gold) 100%);
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    color: var(--feri-white);
+    font-family: var(--feri-font-luxury);
+    font-weight: 600;
+    padding: 25px 30px;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-header::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, var(--feri-gold) 0%, transparent 70%);
+    opacity: 0.1;
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Bottoni Premium */
+.btn-primary {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    border: none;
+    color: var(--feri-white);
+    font-family: var(--feri-font-modern);
+    font-weight: 600;
+    padding: 15px 40px;
+    border-radius: var(--feri-radius-sm);
+    box-shadow: var(--feri-shadow-md);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--feri-gold-light), transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 
+        var(--feri-shadow-xl),
+        0 10px 20px var(--feri-primary-glow);
+}
+
+/* Form Controls Eleganti */
+.form-label {
+    font-family: var(--feri-font-modern);
+    font-weight: 500;
+    color: var(--feri-dark);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.form-control, .form-select, textarea {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid var(--feri-platinum);
+    border-radius: var(--feri-radius-sm);
+    padding: 15px 20px;
+    font-family: var(--feri-font-modern);
+    color: var(--feri-dark);
+    transition: var(--transition-smooth);
+}
+
+.form-control:focus, .form-select:focus, textarea:focus {
+    border-color: var(--feri-gold);
+    box-shadow: 
+        0 0 0 0.25rem rgba(212, 175, 55, 0.25),
+        var(--feri-shadow-md);
+    background: var(--feri-white);
+    transform: translateY(-2px);
+}
+/* Luxury Toggle Switch & Checkbox Styles per Feri Fers */
+
+/* Nascondi il checkbox originale */
+.form-check-input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Container per il nuovo switch */
+.form-check {
+    position: relative;
+    padding-left: 0;
+    margin-bottom: 15px;
+}
+
+.form-check-label {
+    position: relative;
+    padding-left: 65px;
+    cursor: pointer;
+    display: inline-block;
+    line-height: 28px;
+    font-weight: 500;
+    color: var(--feri-dark);
+    transition: color 0.3s ease;
+}
+
+/* Switch Toggle Luxury */
+.form-switch {
+    padding-left: 0 !important;
+}
+.form-switch .form-check-label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 52px;
+    height: 28px;
+    background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+    border-radius: 20px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-switch .form-check-label::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 
+        0 2px 6px rgba(0,0,0,0.2),
+        0 0 0 1px rgba(0,0,0,0.05);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Stato attivo del switch */
+.form-switch .form-check-input:checked + .form-check-label::before {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    box-shadow: 
+        inset 0 2px 4px rgba(0,0,0,0.2),
+        0 0 20px var(--feri-primary-glow);
+}
+
+.form-switch .form-check-input:checked + .form-check-label::after {
+    left: 28px;
+    background: linear-gradient(135deg, var(--feri-gold-light) 0%, var(--feri-gold) 100%);
+    box-shadow: 
+        0 3px 8px rgba(212, 175, 55, 0.4),
+        0 0 0 1px rgba(255,255,255,0.2);
+}
+
+/* Effetto hover */
+.form-switch .form-check-label:hover::before {
+    box-shadow: 
+        inset 0 2px 4px rgba(0,0,0,0.1),
+        0 0 0 3px rgba(173, 23, 54, 0.1);
+}
+
+.form-switch .form-check-input:checked + .form-check-label:hover::before {
+    box-shadow: 
+        inset 0 2px 4px rgba(0,0,0,0.2),
+        0 0 30px var(--feri-primary-glow),
+        0 0 0 3px rgba(173, 23, 54, 0.2);
+}
+
+/* Checkbox Luxury Style */
+.form-check:not(.form-switch) .form-check-label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 24px;
+    height: 24px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.form-check:not(.form-switch) .form-check-label::after {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 5px;
+    width: 6px;
+    height: 12px;
+    border: solid var(--feri-gold);
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg) scale(0);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Checkbox checked state */
+.form-check:not(.form-switch) .form-check-input:checked + .form-check-label::before {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    border-color: var(--feri-primary);
+    box-shadow: 0 3px 12px var(--feri-primary-glow);
+}
+
+.form-check:not(.form-switch) .form-check-input:checked + .form-check-label::after {
+    transform: rotate(45deg) scale(1);
+}
+
+/* Radio Button Luxury Style */
+.form-check-input[type="radio"] + .form-check-label::before {
+    border-radius: 50%;
+}
+
+.form-check-input[type="radio"] + .form-check-label::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    background: var(--feri-gold);
+    border-radius: 50%;
+    transform: scale(0);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    border: none;
+}
+
+.form-check-input[type="radio"]:checked + .form-check-label::after {
+    transform: scale(1);
+}
+
+/* Focus state */
+.form-check-input:focus + .form-check-label::before {
+    box-shadow: 
+        0 0 0 4px rgba(173, 23, 54, 0.1),
+        inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Disabled state */
+.form-check-input:disabled + .form-check-label {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-check-input:disabled + .form-check-label::before {
+    background: #f5f5f5;
+    border-color: #e0e0e0;
+}
+
+/* Animazione premium per il toggle */
+.form-switch .form-check-input:checked + .form-check-label::after {
+    animation: switchBounce 0.4s ease-out;
+}
+
+@keyframes switchBounce {
+    0% { left: 4px; }
+    50% { left: 32px; }
+    60% { left: 26px; }
+    100% { left: 28px; }
+}
+
+/* Versione XL per toggle importanti */
+.form-switch-xl .form-check-label::before {
+    width: 70px;
+    height: 36px;
+}
+
+.form-switch-xl .form-check-label::after {
+    width: 28px;
+    height: 28px;
+}
+
+.form-switch-xl .form-check-input:checked + .form-check-label::after {
+    left: 38px;
+}
+
+.form-switch-xl .form-check-label {
+    padding-left: 85px;
+    line-height: 36px;
+}
+
+/* Indicatori ON/OFF (opzionale) */
+.form-switch-labeled .form-check-label::before {
+    width: 80px;
+}
+
+.form-switch-labeled .form-check-label::after {
+    content: 'OFF';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 600;
+    color: #666;
+    width: 35px;
+    text-shadow: none;
+}
+
+.form-switch-labeled .form-check-input:checked + .form-check-label::after {
+    content: 'ON';
+    left: 41px;
+    color: white;
+}
+
+/* Luxury Glow Effect */
+.form-switch-glow .form-check-input:checked + .form-check-label::before {
+    animation: luxuryGlow 2s ease-in-out infinite;
+}
+
+@keyframes luxuryGlow {
+    0%, 100% { 
+        box-shadow: 
+            inset 0 2px 4px rgba(0,0,0,0.2),
+            0 0 20px var(--feri-primary-glow);
+    }
+    50% { 
+        box-shadow: 
+            inset 0 2px 4px rgba(0,0,0,0.2),
+            0 0 35px var(--feri-primary-glow),
+            0 0 60px rgba(173, 23, 54, 0.2);
+    }
+}
+
+/* Versione con icone */
+.form-switch-icon .form-check-label::after {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    content: "\f00d"; /* X icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #999;
+}
+
+.form-switch-icon .form-check-input:checked + .form-check-label::after {
+    content: "\f00c"; /* Check icon */
+    color: white;
+}
+
+/* Gruppo di checkbox/radio con stile card */
+.form-check-group {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: var(--feri-radius-sm);
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.form-check-group:hover {
+    border-color: var(--feri-primary);
+    box-shadow: 0 4px 12px rgba(173, 23, 54, 0.1);
+}
+
+.form-check-group.selected {
+    border-color: var(--feri-primary);
+    background: linear-gradient(135deg, rgba(173, 23, 54, 0.02) 0%, rgba(212, 175, 55, 0.02) 100%);
+}
+
+/* Inline switches per risparmio spazio */
+.form-check-inline {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.form-check-inline .form-check-label {
+    padding-left: 55px;
+}
+
+/* Email Preview Elegante */
+#email-preview {
+    background: linear-gradient(135deg, var(--feri-pearl) 0%, var(--feri-white) 100%);
+    border: 1px solid var(--feri-gold-light);
+    border-radius: var(--feri-radius-md);
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+#email-preview::before {
+    content: '💎';
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    opacity: 0.3;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Sezioni della Metabox */
+.postbox {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--feri-gold-light);
+    border-radius: var(--feri-radius-md);
+    box-shadow: var(--feri-shadow-lg);
+    padding: 35px;
+}
+
+.postbox h4 {
+    font-family: var(--feri-font-luxury);
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--feri-primary);
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.postbox h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--feri-gold) 0%, var(--feri-primary) 100%);
+    border-radius: 2px;
+}
+
+/* Hover Effects per Input Social */
+.fa-brands {
+    color: var(--feri-gold);
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Animazione per icone */
+.card:hover i {
+    animation: bounce 0.5s ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* Badge e Notifiche */
+.badge-luxury {
+    background: linear-gradient(135deg, var(--feri-gold) 0%, var(--feri-gold-dark) 100%);
+    color: var(--feri-dark);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: var(--feri-shadow-gold);
+}
+
+/* Responsive Luxury */
+@media (max-width: 768px) {
+    .wrap h2 {
+        font-size: 32px;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .btn-primary {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --feri-pearl: #2a2a2a;
+        --feri-white: #1a1a1a;
+        --feri-light-gray: #3a3a3a;
+    }
+    
+    .card {
+        background: rgba(40, 40, 40, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Loading Animation */
+.loading-luxury {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--feri-gold-light);
+    border-radius: 50%;
+    border-top-color: var(--feri-primary);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Tooltip Luxury */
+.tooltip-luxury {
+    position: relative;
+}
+
+.tooltip-luxury::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--feri-dark);
+    color: var(--feri-white);
+    padding: 8px 16px;
+    border-radius: var(--feri-radius-sm);
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.tooltip-luxury:hover::after {
+    opacity: 1;
+}
+
+/* Success Message */
+.updated {
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    padding: 20px;
+    border-radius: var(--feri-radius-sm);
+    box-shadow: var(--feri-shadow-md);
+    margin-bottom: 20px;
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

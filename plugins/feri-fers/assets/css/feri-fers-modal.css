@@ -1,0 +1,178 @@
+/* Contenitore principale del modale (inizialmente nascosto) */
+.ff-modal-container {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+}
+
+/* Quando il modale è attivo */
+.ff-modal-container.is-open {
+    display: block;
+}
+
+/* Overlay scuro di sfondo */
+.ff-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+/* La sidebar del modale */
+.ff-modal-sidebar {
+    position: fixed;
+    top: 0;
+    right: -550px; /* Posizione iniziale fuori dallo schermo */
+    width: 100%;
+    max-width: 550px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 15px rgba(0,0,0,0.2);
+    transition: right 0.4s ease-in-out;
+    z-index: 10001;
+    padding: 25px;
+    overflow-y: auto;
+}
+
+/* Stato aperto della sidebar */
+.ff-modal-container.is-open .ff-modal-sidebar {
+    right: 0; /* Posizione finale dentro lo schermo */
+}
+
+/* Bottone di chiusura */
+.ff-modal-close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    color: #888;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.ff-modal-close:hover {
+    color: #333;
+}
+
+/* Stile dei Tab */
+.ff-tabs-nav {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.ff-tabs-nav li {
+    flex-grow: 1;
+}
+
+.ff-tabs-nav a {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+    font-family: var(--feri-font-text) !important;
+    font-weight: 300 !important;
+    color: var(--feri-primary-hover) !important;
+}
+
+.ff-tabs-nav a.active,
+.ff-tabs-nav a:hover {
+    color: #000;
+    border-bottom-color: var(--feri-primary-hover); /* Colore primario di WordPress */
+}
+.ff-tabs-nav a:focus {
+    border: 0 !important;
+}
+/* Contenuto dei Tab */
+.ff-tab-content {
+    display: none; /* Nascondi tutti i contenuti dei tab */
+}
+
+.ff-tab-content.active {
+    display: block; /* Mostra solo il contenuto del tab attivo */
+}
+
+/* Stile per i form di WordPress */
+.ff-modal-sidebar form {
+    margin-top: 20px;
+}
+.ff-modal-sidebar .login-form label,
+.ff-modal-sidebar #registerform label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+.ff-modal-sidebar .input,
+.ff-modal-sidebar input[type="text"],
+.ff-modal-sidebar input[type="password"],
+.ff-modal-sidebar input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+.ff-modal-sidebar .button-primary {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    background: #0073aa;
+    color: #fff;
+    cursor: pointer;
+}
+.ff-modal-sidebar .button-primary:hover {
+    background: #005a87;
+}
+#wppb-login-wrap p {
+    display: flex;
+    flex-direction: column;
+}
+.wppb-form-field input {
+    width: 100% !important;
+}
+#wppb-login-wrap label,
+#wppb-register-user label {
+    width: 100% !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: var(--feri-font-buttons) !important;
+    font-weight: 400 !important;
+    margin-bottom: 5px !important;
+    font-size: 14px !important;
+}
+#wppb-form-style-3-wrapper p.login-remember {
+    overflow: visible !important;
+    align-items: flex-start;
+    flex-direction: row !important;
+    text-transform: capitalize !important;
+}
+#wppb-loginform .login-submit input#wppb-submit,
+.wppb-user-forms input[type="submit"] {
+    font-size: 14px;
+    border: 1px solid var( --feri-primary-hover) !important;
+    border-radius: 0 !important;    
+    transition: all 0.3s ease-in-out;
+}
+#wppb-loginform .login-submit input#wppb-submit:hover,
+.wppb-user-forms input[type="submit"]:hover {
+    border-radius: 0 !important;    
+}
+
+#wppb-register-user input {
+    border-radius: 0 !important; 
+}

@@ -1,0 +1,333 @@
+/* Frontend Styles per Feri Fers */
+
+/* Importa i font Google */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* Variabili CSS riutilizzabili */
+:root {
+    --feri-primary: #AD1736;
+    --feri-primary-dark: #8a122b;
+    --feri-primary-light: #d63859;
+    --feri-gold: #D4AF37;
+    --feri-gold-light: #F4E5B2;
+    --feri-pearl: #FFF8F0;
+    --feri-dark: #1a1a1a;
+    --feri-white: #ffffff;
+    
+    --feri-font-luxury: 'Playfair Display', serif;
+    --feri-font-modern: 'Montserrat', sans-serif;
+    
+    --feri-shadow-sm: 0 2px 15px rgba(0,0,0,0.08);
+    --feri-shadow-md: 0 5px 25px rgba(0,0,0,0.12);
+    
+    --feri-radius-sm: 12px;
+    --feri-radius-md: 20px;
+}
+
+/* Account Dashboard Styles */
+.woocommerce-MyAccount-content {
+    background: var(--feri-pearl);
+    padding: 30px;
+    border-radius: var(--feri-radius-md);
+}
+
+/* Birthday Banner */
+.feri-birthday-banner {
+    background: linear-gradient(135deg, var(--feri-gold) 0%, var(--feri-primary) 100%);
+    color: white;
+    padding: 40px;
+    border-radius: var(--feri-radius-md);
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    animation: shimmerEffect 3s ease-in-out infinite;
+}
+
+@keyframes shimmerEffect {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+}
+
+.feri-birthday-banner h2 {
+    font-family: var(--feri-font-luxury);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.feri-birthday-banner .discount-code {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 20px 0;
+    border: 2px dashed rgba(255,255,255,0.5);
+}
+
+/* Login/Register Forms */
+.feri-auth-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: var(--feri-radius-md);
+    box-shadow: var(--feri-shadow-md);
+}
+
+.feri-auth-container h2 {
+    font-family: var(--feri-font-luxury);
+    color: var(--feri-primary);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.feri-auth-container .form-row {
+    margin-bottom: 20px;
+}
+
+.feri-auth-container label {
+    font-family: var(--feri-font-modern);
+    font-weight: 500;
+    color: var(--feri-dark);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.feri-auth-container input[type="text"],
+.feri-auth-container input[type="email"],
+.feri-auth-container input[type="password"],
+.feri-auth-container input[type="date"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: var(--feri-radius-sm);
+    font-family: var(--feri-font-modern);
+    transition: all 0.3s;
+}
+
+.feri-auth-container input:focus {
+    border-color: var(--feri-gold);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.feri-auth-container .button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    color: white;
+    border: none;
+    border-radius: var(--feri-radius-sm);
+    font-family: var(--feri-font-modern);
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.feri-auth-container .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(173, 23, 54, 0.3);
+}
+
+/* Social Login Buttons */
+.feri-social-login {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.feri-social-login h3 {
+    text-align: center;
+    color: var(--feri-gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.social-login-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-login-btn {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: var(--feri-radius-sm);
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--feri-dark);
+}
+
+.social-login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--feri-shadow-sm);
+}
+
+.social-login-btn.facebook { border-color: #3b5998; color: #3b5998; }
+.social-login-btn.google { border-color: #db4437; color: #db4437; }
+
+/* Account Menu Enhancement */
+.woocommerce-MyAccount-navigation ul {
+    border: none;
+    box-shadow: var(--feri-shadow-md);
+    border-radius: var(--feri-radius-md);
+    overflow: hidden;
+    background: white;
+}
+
+.woocommerce-MyAccount-navigation ul li {
+    border: none;
+    margin: 0;
+}
+
+.woocommerce-MyAccount-navigation ul li a {
+    padding: 18px 25px;
+    font-family: var(--feri-font-modern);
+    font-weight: 500;
+    color: var(--feri-dark);
+    transition: all 0.3s;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.woocommerce-MyAccount-navigation ul li a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--feri-primary);
+    transform: scaleY(0);
+    transition: transform 0.3s;
+}
+
+.woocommerce-MyAccount-navigation ul li.is-active a::before,
+.woocommerce-MyAccount-navigation ul li a:hover::before {
+    transform: scaleY(1);
+}
+
+.woocommerce-MyAccount-navigation ul li.is-active a {
+    background: var(--feri-primary-light);
+    background: linear-gradient(90deg, rgba(173, 23, 54, 0.1) 0%, transparent 100%);
+    color: var(--feri-primary);
+}
+
+/* Product Cards Enhancement */
+.products .product {
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.products .product:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--feri-shadow-md);
+}
+
+.products .product .onsale {
+    background: linear-gradient(135deg, var(--feri-gold) 0%, var(--feri-primary) 100%);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--feri-font-modern);
+    font-weight: 600;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Cart Enhancement */
+.woocommerce-message {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    color: white;
+    border: none;
+    border-radius: var(--feri-radius-sm);
+    padding: 20px;
+    box-shadow: var(--feri-shadow-md);
+}
+
+.woocommerce-message a {
+    color: var(--feri-gold);
+    font-weight: 600;
+}
+
+/* Checkout Enhancement */
+.woocommerce-checkout #payment {
+    background: white;
+    border-radius: var(--feri-radius-md);
+    box-shadow: var(--feri-shadow-md);
+    padding: 30px;
+}
+
+#place_order {
+    background: linear-gradient(135deg, var(--feri-primary) 0%, var(--feri-primary-dark) 100%);
+    color: white;
+    padding: 18px 40px;
+    border: none;
+    border-radius: var(--feri-radius-sm);
+    font-family: var(--feri-font-modern);
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#place_order:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(173, 23, 54, 0.3);
+}
+
+/* Loading Animation */
+.feri-loading {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid var(--feri-gold-light);
+    border-radius: 50%;
+    border-top-color: var(--feri-primary);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .feri-auth-container {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+    
+    .woocommerce-MyAccount-navigation {
+        margin-bottom: 30px;
+    }
+    
+    .feri-birthday-banner h2 {
+        font-size: 28px;
+    }
+}
